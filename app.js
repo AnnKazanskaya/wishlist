@@ -37,8 +37,8 @@ const price = g => g.priceText || (g.price ? (g.approx ? '≈ ' : '') + g.price.
 const link = g => `href="${g.url}" target="_blank" rel="noopener"`;
 
 function card(g) {
-  return `<article class="card ${g.tone}${g.wide ? ' wide' : ''}${g.bleed ? ' bleed' : ''}" id="${g.id}">
-    <a class="pic" ${link(g)} tabindex="-1" aria-hidden="true"><img src="img/${g.id}.webp?v=2" alt="" loading="lazy" decoding="async"><span class="stamp">Забронирован</span></a>
+  return `<article class="card ${g.tone}${g.wide ? ' wide' : ''}${g.cover ? ' cover' : ''}" id="${g.id}">
+    <a class="pic" ${link(g)} tabindex="-1" aria-hidden="true"><img src="img/${g.id}.webp?v=3" alt="" loading="lazy" decoding="async"><span class="stamp">Забронирован</span></a>
     <div class="info">
       ${g.wide ? '' : `<p class="price${g.price ? '' : ' ask'}">${price(g)}</p>`}
       <h3><a ${link(g)}>${g.name}</a></h3>
@@ -52,7 +52,7 @@ function card(g) {
     </div>
   </article>`;
 }
-$('#list').innerHTML = window.GIFTS.map(s => `<section><h2>${s.group}</h2><div class="grid">${s.items.map(card).join('')}</div></section>`).join('');
+$('#list').innerHTML = window.GIFTS.map(s => `<section><h2>${s.group}</h2><div class="grid" style="--n:${s.items.length}">${s.items.map(card).join('')}</div></section>`).join('');
 
 // предметы в нарисованной коробке: [id, слева %, сверху %, ширина %, поворот, номер слева %, номер сверху %]
 [
@@ -65,7 +65,7 @@ $('#list').innerHTML = window.GIFTS.map(s => `<section><h2>${s.group}</h2><div c
 ].forEach(([id, l, t, w, r, bl, bt], i) => {
   const g = items.find(x => x.id === id);
   $('#box').insertAdjacentHTML('beforeend',
-    `<a class="toy" href="#${id}" aria-label="${g.name}" style="left:${l}%;top:${t}%;width:${w}%"><img src="img/${id}.webp?v=2" alt="" style="rotate:${r}deg"><b style="left:${bl}%;top:${bt}%">( 0${i + 1} )</b></a>`);
+    `<a class="toy" href="#${id}" aria-label="${g.name}" style="left:${l}%;top:${t}%;width:${w}%"><img src="img/${id}.webp?v=3" alt="" style="rotate:${r}deg"><b style="left:${bl}%;top:${bt}%">( 0${i + 1} )</b></a>`);
 });
 
 function paint() {

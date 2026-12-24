@@ -23,10 +23,10 @@ window.GIFTS = [
     { id: 'punch', name: 'Фигурный дырокол «Марка»', note: 'Вырезает почтовые марки, 25 мм', shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/2145287479/detail.aspx?size=3813680205', tone: 'sky' }
   ]},
   { group: 'Для себя', items: [
-    { id: 'socks', name: 'Высокие носки, 5 пар', note: 'KOSALI Socks', price: 590, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/597036696/detail.aspx?size=813904626', tone: 'sky', bleed: true },
+    { id: 'socks', name: 'Высокие носки, 5 пар', note: 'KOSALI Socks', price: 590, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/597036696/detail.aspx?size=813904626', tone: 'wine', cover: true },
     { id: 'dryer', name: 'Фен с насадками 5 в 1', note: 'Розовый, обязательно с диффузором', shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/2247431436/detail.aspx?size=4008706635', tone: 'pale' },
     { id: 'oral-b', name: 'Электрическая щётка Oral-B', note: 'Vitality Pro, 2 насадки', price: 2690, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/1335435663/detail.aspx?size=1980783125', tone: 'sky' },
-    { id: 'knife', name: 'Складной нож', note: 'Туристический, с гравировкой', price: 460, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/205995069/detail.aspx?size=330964980', tone: 'pale' }
+    { id: 'knife', name: 'Складной нож', note: 'Туристический, с гравировкой', price: 460, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/205995069/detail.aspx?size=330964980', tone: 'wine' }
   ]},
   { group: 'И ещё одна мелочь', items: [
     { id: 'charger', name: 'Додж Чарджер 1970', note: 'Можно без банта. Можно скинуться.', priceText: 'Дороже носков', shop: 'Дром', url: 'https://auto.drom.ru/dodge/charger/', tone: 'wine', wide: true, book: 'Беру Додж', taken: 'Додж забронирован. Жду ключи' }
