@@ -14,7 +14,7 @@ revoke all on public.gifts from anon, authenticated;
 insert into public.gifts(id) values
  ('charger'),('patchwork'),('star-planner'),('white-planner'),('gta'),('tundra'),
  ('pencil-metal'),('socks'),('oral-b'),('fountain-pen'),('seneca'),('tomorrow'),
- ('knife'),('snow-dog'),('penac'),('dryer'),('beasts'),('punch')
+ ('knife'),('snow-dog'),('penac'),('dryer'),('beasts'),('punch'),('cartridges')
 on conflict do nothing;
 
 create or replace function public.wl_list() returns setof text

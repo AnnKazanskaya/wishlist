@@ -38,7 +38,7 @@ const link = g => `href="${g.url}" target="_blank" rel="noopener"`;
 
 function card(g) {
   return `<article class="card ${g.tone}${g.wide ? ' wide' : ''}${g.cover ? ' cover' : ''}${g.close ? ' close' : ''}" id="${g.id}">
-    <a class="pic" ${link(g)} tabindex="-1" aria-hidden="true"><img src="img/${g.img || g.id}.webp?v=4" alt="" loading="lazy" decoding="async"><span class="stamp">Забронирован</span></a>
+    <a class="pic" ${link(g)} tabindex="-1" aria-hidden="true"><img src="img/${g.img || g.id}.webp?v=4" alt="" loading="lazy"><span class="stamp">Забронирован</span></a>
     <div class="info">
       ${g.wide ? '' : `<p class="price${g.price ? '' : ' ask'}">${price(g)}</p>`}
       <h3><a ${link(g)}>${g.name}</a></h3>
