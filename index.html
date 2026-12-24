@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мой вишлист</title>
+<meta name="description" content="Выбери подарок и забронируй его одним нажатием, чтобы никто не подарил то же самое.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b9dbf3">
+<meta property="og:title" content="Мой вишлист">
+<meta property="og:description" content="Выбери подарок и забронируй его одним нажатием">
+<meta property="og:image" content="https://annkazanskaya.github.io/wishlist/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%236b0f24'/%3E%3Cpath d='M16 24 8.5 16.6a4.6 4.6 0 0 1 6.6-6.4l.9.9.9-.9a4.6 4.6 0 0 1 6.6 6.4z' fill='%23b9dbf3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/cond-900-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=4">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-text">
+    <h1>Мой<br>вишлист</h1>
+    <p>Выбери подарок и нажми «Забронировать», чтобы никто не подарил то же самое. Регистрация не нужна.</p>
+  </div>
+  <div class="box" id="box">
+    <svg class="lines" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M14 66C70 56 130 60 200 55c62-3 120-6 184-3 7 22 6 48-1 72-60 7-122 4-184 8-62 3-124 6-184 2-8-22-8-46-1-68Z"/>
+      <path d="M19 143c60-6 120-3 182-5 60-2 118-5 179-1 8 78 7 160-2 243-58 8-118 3-178 6-62 3-122 6-180-3-9-78-8-160-1-240Z"/>
+    </svg>
+    <svg class="bow" viewBox="0 0 240 130" aria-hidden="true"><path d="M4 124c52 2 92-20 116-54C100 40 62-6 42 8 22 24 70 62 120 70c48-8 96-48 76-64C176-8 140 38 120 70c26 36 62 52 116 54"/></svg>
+    <svg class="sticker" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="58" class="s-out"/><circle cx="60" cy="60" r="50" class="s-in"/>
+      <defs><path id="ring" d="M60 60m-35 0a35 35 0 1 1 70 0a35 35 0 1 1-70 0"/></defs>
+      <text><textPath href="#ring" textLength="212">очень хочу • очень хочу • </textPath></text>
+      <path class="s-heart" d="M60 77 45.500 62.500a8.800 8.800 0 0 1 12.500-12.400l2 2 2-2a8.800 8.800 0 0 1 12.500 12.400z"/>
+    </svg>
+  </div>
+</header>
+<main>
+  <div class="bar">
+    <p id="count" aria-live="polite">Загружаю брони</p>
+    <label class="switch"><input type="checkbox" id="onlyFree"><span></span>Только свободные</label>
+  </div>
+  <p id="offline" class="offline" hidden>Брони сейчас не загрузились. Ссылки на подарки работают, а бронь попробуй чуть позже.</p>
+  <div id="list"></div>
+</main>
+<footer>
+  <p>Передумать можно в любой момент: открой сайт с того же телефона и нажми «Отменить бронь».</p>
+  <p class="small">Цены со знаком ≈ примерные, точная видна в магазине. Фото Доджа: <a href="https://commons.wikimedia.org/wiki/File:1970_Dodge_Charger_R-T_500_SE_Magnum.jpg">Calreyn88</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru">CC BY-SA 4.0</a>, фон убран, цвет изменён.</p>
+</footer>
+<script src="gifts.js?v=4"></script>
+<script src="app.js?v=4"></script>
+</body>
+</html>
