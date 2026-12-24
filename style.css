@@ -47,6 +47,7 @@ h2{font:900 clamp(46px,12.500vw,76px)/.86 var(--cond);text-transform:uppercase;c
 .sky .pic{background:var(--sky-2)}.pale .pic{background:var(--pale)}.wine .pic{background:var(--wine)}
 .pic img{position:absolute;inset:11%;width:78%;height:78%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(30,5,12,.25));transition:transform .35s var(--ease),opacity .25s}
 .cover .pic img{inset:0;width:100%;height:100%;object-fit:cover;filter:none}
+.close .pic img{inset:0;width:100%;height:100%;object-position:center bottom}
 .cover .pic:hover img{transform:scale(1.04)}
 .info{flex:1;padding:11px 2px 12px}
 .price{font:900 32px/1 var(--cond);color:var(--wine);white-space:nowrap}
