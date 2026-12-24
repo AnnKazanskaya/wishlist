@@ -85,7 +85,7 @@ h3 a{text-decoration:none}
 .wide .err{color:var(--white)}
 .wide :focus-visible{outline-color:var(--sky)}
 footer{padding-block:40px calc(36px + env(safe-area-inset-bottom));color:var(--wine)}
-footer p{max-width:62ch}.small{font-size:14px;margin-top:12px}
+footer p{max-width:62ch}
 
 @media(max-width:719px){
  .card:last-child:nth-child(odd):not(.wide){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:1fr auto;column-gap:12px}
