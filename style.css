@@ -19,7 +19,7 @@ h1{font:900 clamp(80px,27.500vw,190px)/.76 var(--cond);text-transform:uppercase;
 .bow{position:absolute;left:23%;top:-1.500%;width:50%}
 .sticker{position:absolute;right:2%;top:7%;width:25%;z-index:3}
 .s-out{fill:var(--white);stroke:var(--wine);stroke-width:2}.s-in{fill:var(--wine)}
-.sticker text{font:700 15px var(--text);fill:var(--sky)}
+.sticker text{font:700 16.5px var(--text);fill:var(--sky)}
 .s-heart{fill:var(--sky)}
 .toy{position:absolute;display:block;transition:transform .25s var(--ease)}
 .toy img{width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(59,10,22,.22))}
