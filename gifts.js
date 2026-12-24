@@ -24,7 +24,7 @@ window.GIFTS = [
   ]},
   { group: 'Для себя', items: [
     { id: 'socks', name: 'Высокие носки, 5 пар', note: 'KOSALI Socks', price: 590, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/597036696/detail.aspx?size=813904626', tone: 'sky', bleed: true },
-    { id: 'dryer', name: 'Фен с насадками 5 в 1', note: 'Розовый', shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/2247431436/detail.aspx?size=4008706635', tone: 'pale' },
+    { id: 'dryer', name: 'Фен с насадками 5 в 1', note: 'Розовый, обязательно с диффузором', shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/2247431436/detail.aspx?size=4008706635', tone: 'pale' },
     { id: 'oral-b', name: 'Электрическая щётка Oral-B', note: 'Vitality Pro, 2 насадки', price: 2690, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/1335435663/detail.aspx?size=1980783125', tone: 'sky' },
     { id: 'knife', name: 'Складной нож', note: 'Туристический, с гравировкой', price: 460, approx: true, shop: 'Wildberries', url: 'https://www.wildberries.ru/catalog/205995069/detail.aspx?size=330964980', tone: 'pale' }
   ]},
